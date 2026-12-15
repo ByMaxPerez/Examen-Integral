@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactos-TIENDA URBANS</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="shortcut icon" href="img/icono.jpg" type="image/x-icon">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-uppercase" href="index.html">
+                <i class="bi bi-bag-check me-2"></i>Estilo Urbano
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal" aria-expanded="false" aria-label="Menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="tienda.html">Tienda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contacto.html">Contacto</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="blog.html">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="noticias.html">Noticias</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+        <div class="text-center mb-5">
+            <h1 class="text-uppercase fw-bold">Contáctanos</h1>
+            <p class="lead text-muted">Escríbenos para consultar tallas, disponibilidad o realizar un pedido.</p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-12 col-lg-7">
+                <div class="border rounded p-4 bg-light h-100">
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <h2 class="h4 text-uppercase fw-bold mb-0">Envíanos un mensaje</h2>
+                        <button type="button" class="btn btn-outline-primary btn-sm" data-bs-toggle="popover"
+                            data-bs-trigger="focus" title="Ayuda"
+                            data-bs-content="Completa todos los campos obligatorios antes de enviar.">
+                            <i class="bi bi-question-circle me-1"></i>Ayuda
+                        </button>
+                    </div>
+
+                    <form id="formContacto" class="row g-3 needs-validation" novalidate>
+                        <div class="col-12 col-md-6">
+                            <label for="nombre" class="form-label fw-bold">
+                                Nombre completo
+                                <button type="button" class="btn btn-link p-0 ms-1 align-baseline"
+                                    data-bs-toggle="popover" data-bs-trigger="focus" title="Nombre"
+                                    data-bs-content="Escribe tu nombre y apellido.">
+                                    <i class="bi bi-info-circle"></i>
+                                </button>
+                            </label>
+                            <input type="text" class="form-control" id="nombre" name="nombre"
+                                placeholder="Ej. Luis Paredes" required>
+                            <div class="invalid-feedback">Campo obligatorio.</div>
+                        </div>
+
+                        <div class="col-12 col-md-6">
+                            <label for="correo" class="form-label fw-bold">
+                                Correo electrónico
+                                <button type="button" class="btn btn-link p-0 ms-1 align-baseline"
+                                    data-bs-toggle="popover" data-bs-trigger="focus" title="Correo"
+                                    data-bs-content="Ingresa un correo válido para responderte.">
+                                    <i class="bi bi-info-circle"></i>
+                                </button>
+                            </label>
+                            <input type="email" class="form-control" id="correo" name="correo"
+                                placeholder="nombre@dominio.com" required>
+                            <div class="invalid-feedback">Correo inválido.</div>
+                        </div>
+
+                        <div class="col-12">
+                            <label for="asunto" class="form-label fw-bold">Asunto</label>
+                            <input type="text" class="form-control" id="asunto" name="asunto"
+                                placeholder="Consulta de tallas o disponibilidad" required>
+                            <div class="invalid-feedback">Ingrese el asunto de su consulta.</div>
+                        </div>
+
+                        <div class="col-12">
+                            <label for="mensaje" class="form-label fw-bold">Mensaje</label>
+                            <textarea class="form-control" id="mensaje" name="mensaje" rows="4"
+                                placeholder="Escribe tu consulta aquí..." required></textarea>
+                            <div class="invalid-feedback">Ingrese su mensaje.</div>
+                        </div>
+
+                        <div class="col-12">
+                            <button type="submit" class="btn btn-success">
+                                <i class="bi bi-send me-1"></i>Enviar consulta
+                            </button>
+                            <button type="reset" class="btn btn-outline-secondary ms-2">
+                                <i class="bi bi-eraser me-1"></i>Limpiar
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <div class="col-12 col-lg-5">
+                <div class="border rounded p-4 bg-light h-100">
+                    <h2 class="h4 text-uppercase fw-bold mb-3">Información de la tienda</h2>
+                    <p class="mb-2">
+                        <i class="bi bi-geo-alt-fill text-primary me-2"></i>
+                        <strong>Dirección:</strong> Av. Los Constructores 420, Lima
+                    </p>
+                    <p class="mb-2">
+                        <i class="bi bi-telephone-fill text-primary me-2"></i>
+                        <strong>Teléfono:</strong> (01) 450-8820
+                    </p>
+                    <p class="mb-3">
+                        <i class="bi bi-clock-fill text-primary me-2"></i>
+                        <strong>Horario:</strong> Lun a Sáb, 9:00 a.m. - 7:00 p.m.
+                    </p>
+
+                    <h3 class="h6 text-uppercase fw-bold mt-3 mb-2">Horarios de atención</h3>
+                    <div class="table-responsive mb-3">
+                        <table class="table table-bordered table-striped bg-white mb-0">
+                            <thead class="table-dark">
+                                <tr>
+                                    <th>Día</th>
+                                    <th>Horario</th>
+                                    <th>Estado</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Lun - Vie</td>
+                                    <td>09:00 - 19:00</td>
+                                    <td>Abierto</td>
+                                </tr>
+                                <tr>
+                                    <td>Sábado</td>
+                                    <td>09:00 - 18:00</td>
+                                    <td>Abierto</td>
+                                </tr>
+                                <tr>
+                                    <td>Domingo</td>
+                                    <td>10:00 - 14:00</td>
+                                    <td>Horario especial</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <img src="img/tienda.jpg" class="img-fluid rounded tienda-img w-100"
+                        alt="Vista interior de la tienda Estilo Urbano">
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div class="modal fade" id="modalConfirmacion" tabindex="-1" aria-labelledby="tituloConfirmacion"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold" id="tituloConfirmacion">
+                        <i class="bi bi-check-circle-fill text-success me-2"></i>Consulta enviada
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    Gracias por escribirnos. Tu consulta ha sido enviada correctamente.
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Aceptar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="pie-pagina py-4 mt-5">
+        <div class="container text-center">
+            <p class="mb-1 fw-bold">Estilo Urbano</p>
+            <p class="mb-0 small">Todos los derechos reservados.</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        let popovers = document.querySelectorAll('[data-bs-toggle="popover"]');
+        popovers.forEach(function (popover) {
+            new bootstrap.Popover(popover);
+        });
+
+        let formulario = document.getElementById("formContacto");
+        let modalEnvio = new bootstrap.Modal(document.getElementById("modalConfirmacion"));
+
+        formulario.addEventListener("submit", function (evento) {
+            evento.preventDefault();
+            evento.stopPropagation();
+
+            if (formulario.checkValidity()) {
+                modalEnvio.show();
+                formulario.reset();
+                formulario.classList.remove("was-validated");
+            } else {
+                formulario.classList.add("was-validated");
+            }
+        });
+    </script>
+</body>
+
+</html>
